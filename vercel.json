@@ -1,0 +1,15 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "crons": [
+    {
+      "path": "/api/slack-digest",
+      "schedule": "0 4 * * 1-5"
+    },
+    {
+      "path": "/api/kb-intel",
+      "schedule": "0 5 * * 1"
+    }
+  ]
+}
